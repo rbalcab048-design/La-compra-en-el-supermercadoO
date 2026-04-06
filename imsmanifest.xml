@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="eXe-MANIFEST-mnnisq6eglyk3"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:imsmd="http://www.imsglobal.org/xsd/imsmd_v1p2">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <adlcp:location>imslrm.xml</adlcp:location>
+  </metadata>
+  <organizations default="eXe-mnnisq6eglyk3">
+    <organization identifier="eXe-mnnisq6eglyk3" structure="hierarchical">
+      <title>La compra en el supermercado</title>
+      <item identifier="ITEM-page-mnngex6o-hcj9e3e95" identifierref="RES-page-mnngex6o-hcj9e3e95" isvisible="true">
+        <title>La compra en el supermercado</title>
+        <item identifier="ITEM-page-mnngex6q-3zqpxt2qa" identifierref="RES-page-mnngex6q-3zqpxt2qa" isvisible="true">
+          <title>Presentación de la SdA</title>
+        </item>
+        <item identifier="ITEM-page-mnngex6r-zvxy55sl2" identifierref="RES-page-mnngex6r-zvxy55sl2" isvisible="true">
+          <title>Mindmpap</title>
+        </item>
+        <item identifier="ITEM-page-mnngex6s-5l88vyvg9" identifierref="RES-page-mnngex6s-5l88vyvg9" isvisible="true">
+          <title>Seguridad en las redes</title>
+        </item>
+        <item identifier="ITEM-page-mnngex6s-vk73pe2z4" identifierref="RES-page-mnngex6s-vk73pe2z4" isvisible="true">
+          <title>Sesiones</title>
+          <item identifier="ITEM-page-mnngex6t-qyqcl7xjp" identifierref="RES-page-mnngex6t-qyqcl7xjp" isvisible="true">
+            <title>Sesiones</title>
+            <item identifier="ITEM-page-mnngex6t-d6b4etmrj" identifierref="RES-page-mnngex6t-d6b4etmrj" isvisible="true">
+              <title>Introducción a la SdA. Partes del supermercado</title>
+            </item>
+            <item identifier="ITEM-page-mnngex6t-wfl0u487z" identifierref="RES-page-mnngex6t-wfl0u487z" isvisible="true">
+              <title>El reconocimiento de las monedas.</title>
+            </item>
+            <item identifier="ITEM-page-mnngex6u-00mzmlask" identifierref="RES-page-mnngex6u-00mzmlask" isvisible="true">
+              <title>El cálculo de sumas y restas</title>
+            </item>
+            <item identifier="ITEM-page-mnngex6u-djr3wlaic" identifierref="RES-page-mnngex6u-djr3wlaic" isvisible="true">
+              <title>La elaboración de la lista de la compra y exposición</title>
+            </item>
+            <item identifier="ITEM-page-mnngex6v-jotkbqkyx" identifierref="RES-page-mnngex6v-jotkbqkyx" isvisible="true">
+              <title>La compra en clase</title>
+            </item>
+            <item identifier="ITEM-page-mnngex6v-uvcb54yq1" identifierref="RES-page-mnngex6v-uvcb54yq1" isvisible="true">
+              <title>Tarea final</title>
+            </item>
+          </item>
+          <item identifier="ITEM-page-mnngex6v-qxew3um6q" identifierref="RES-page-mnngex6v-qxew3um6q" isvisible="true">
+            <title>Guía didáctica</title>
+          </item>
+        </item>
+        <item identifier="ITEM-page-mnngex6w-ujzmpbb5e" identifierref="RES-page-mnngex6w-ujzmpbb5e" isvisible="true">
+          <title>La evaluación</title>
+        </item>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES-page-mnngex6o-hcj9e3e95" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="index.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mnngex6q-3zqpxt2qa" type="webcontent" adlcp:scormtype="sco" href="html/presentacion-de-la-sda.html">
+      <file href="html/presentacion-de-la-sda.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mnngex6r-zvxy55sl2" type="webcontent" adlcp:scormtype="sco" href="html/mindmpap.html">
+      <file href="html/mindmpap.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mnngex6s-5l88vyvg9" type="webcontent" adlcp:scormtype="sco" href="html/seguridad-en-las-redes.html">
+      <file href="html/seguridad-en-las-redes.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mnngex6s-vk73pe2z4" type="webcontent" adlcp:scormtype="sco" href="html/sesiones.html">
+      <file href="html/sesiones.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mnngex6t-qyqcl7xjp" type="webcontent" adlcp:scormtype="sco" href="html/sesiones-2.html">
+      <file href="html/sesiones-2.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mnngex6t-d6b4etmrj" type="webcontent" adlcp:scormtype="sco" href="html/introduccion-a-la-sda-partes-del-supermercado.html">
+      <file href="html/introduccion-a-la-sda-partes-del-supermercado.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mnngex6t-wfl0u487z" type="webcontent" adlcp:scormtype="sco" href="html/el-reconocimiento-de-las-monedas.html">
+      <file href="html/el-reconocimiento-de-las-monedas.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mnngex6u-00mzmlask" type="webcontent" adlcp:scormtype="sco" href="html/el-calculo-de-sumas-y-restas.html">
+      <file href="html/el-calculo-de-sumas-y-restas.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mnngex6u-djr3wlaic" type="webcontent" adlcp:scormtype="sco" href="html/la-elaboracion-de-la-lista-de-la-compra-y-exposici.html">
+      <file href="html/la-elaboracion-de-la-lista-de-la-compra-y-exposici.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mnngex6v-jotkbqkyx" type="webcontent" adlcp:scormtype="sco" href="html/la-compra-en-clase.html">
+      <file href="html/la-compra-en-clase.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mnngex6v-uvcb54yq1" type="webcontent" adlcp:scormtype="sco" href="html/tarea-final.html">
+      <file href="html/tarea-final.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mnngex6v-qxew3um6q" type="webcontent" adlcp:scormtype="sco" href="html/guia-didactica.html">
+      <file href="html/guia-didactica.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mnngex6w-ujzmpbb5e" type="webcontent" adlcp:scormtype="sco" href="html/la-evaluacion.html">
+      <file href="html/la-evaluacion.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="COMMON_FILES" type="webcontent" adlcp:scormtype="asset">
+      <file href="content.dtd"/>
+      <file href="content.xml"/>
+      <file href="content/css/base.css"/>
+      <file href="content/img/exe_powered_logo.png"/>
+      <file href="content/resources/0.jpg"/>
+      <file href="content/resources/1.jpg"/>
+      <file href="content/resources/2.jpg"/>
+      <file href="content/resources/7.1. mapa mental canva.jpg"/>
+      <file href="content/resources/7.1. mapa mental canva.pdf"/>
+      <file href="content/resources/Diana de Evaluación Educativa Autoevaluación.jpg"/>
+      <file href="content/resources/La compra en el supermercado (1).png"/>
+      <file href="content/resources/Seguridad en las redes.png"/>
+      <file href="content/resources/carrito.avif"/>
+      <file href="content/resources/dinero.jpg"/>
+      <file href="content/resources/sumas y restas.png"/>
+      <file href="content/resources/supermercado 2..jpg"/>
+      <file href="idevices/image-gallery/exequextsq.svg"/>
+      <file href="idevices/image-gallery/image-gallery.css"/>
+      <file href="idevices/image-gallery/image-gallery.html"/>
+      <file href="idevices/image-gallery/image-gallery.js"/>
+      <file href="idevices/image-gallery/simple-lightbox.min.css"/>
+      <file href="idevices/image-gallery/simple-lightbox.min.js"/>
+      <file href="idevices/text/exequextsq.svg"/>
+      <file href="idevices/text/text.css"/>
+      <file href="idevices/text/text.html"/>
+      <file href="idevices/text/text.js"/>
+      <file href="imslrm.xml"/>
+      <file href="libs/SCOFunctions.js"/>
+      <file href="libs/SCORM_API_wrapper.js"/>
+      <file href="libs/bootstrap/bootstrap.bundle.min.js"/>
+      <file href="libs/bootstrap/bootstrap.bundle.min.js.map"/>
+      <file href="libs/bootstrap/bootstrap.min.css"/>
+      <file href="libs/bootstrap/bootstrap.min.css.map"/>
+      <file href="libs/common.js"/>
+      <file href="libs/common_i18n.js"/>
+      <file href="libs/exe_atools/exe_atools.css"/>
+      <file href="libs/exe_atools/exe_atools.js"/>
+      <file href="libs/exe_atools/exe_atools.png"/>
+      <file href="libs/exe_atools/exe_atools_ah.woff2"/>
+      <file href="libs/exe_atools/exe_atools_ah_ext.woff2"/>
+      <file href="libs/exe_atools/exe_atools_mo.woff2"/>
+      <file href="libs/exe_atools/exe_atools_mo_cy.woff2"/>
+      <file href="libs/exe_atools/exe_atools_mo_cy_ext.woff2"/>
+      <file href="libs/exe_atools/exe_atools_mo_ext.woff2"/>
+      <file href="libs/exe_atools/exe_atools_mo_vi.woff2"/>
+      <file href="libs/exe_atools/exe_atools_od.woff"/>
+      <file href="libs/exe_atools/exe_atools_od_b.woff"/>
+      <file href="libs/exe_atools/exe_atools_od_bi.woff"/>
+      <file href="libs/exe_atools/exe_atools_od_i.woff"/>
+      <file href="libs/exe_export.js"/>
+      <file href="libs/exe_lightbox/exe_lightbox.css"/>
+      <file href="libs/exe_lightbox/exe_lightbox.js"/>
+      <file href="libs/exe_lightbox/exe_lightbox_default_thumb.png"/>
+      <file href="libs/exe_lightbox/exe_lightbox_loader.gif"/>
+      <file href="libs/exe_lightbox/exe_lightbox_sprite.png"/>
+      <file href="libs/exe_lightbox/exe_lightbox_sprite_next.png"/>
+      <file href="libs/exe_lightbox/exe_lightbox_sprite_prev.png"/>
+      <file href="libs/exe_lightbox/exe_lightbox_sprite_x.png"/>
+      <file href="libs/exe_lightbox/exe_lightbox_sprite_y.png"/>
+      <file href="libs/favicon.ico"/>
+      <file href="libs/jquery/jquery.min.js"/>
+      <file href="theme/config.xml"/>
+      <file href="theme/icons/activity.png"/>
+      <file href="theme/icons/agreement.png"/>
+      <file href="theme/icons/alert.png"/>
+      <file href="theme/icons/arts.png"/>
+      <file href="theme/icons/ask.png"/>
+      <file href="theme/icons/book.png"/>
+      <file href="theme/icons/calculate.png"/>
+      <file href="theme/icons/case.png"/>
+      <file href="theme/icons/chrono.png"/>
+      <file href="theme/icons/collaborative.png"/>
+      <file href="theme/icons/competencies.png"/>
+      <file href="theme/icons/diary.png"/>
+      <file href="theme/icons/diary_alt.png"/>
+      <file href="theme/icons/discuss.png"/>
+      <file href="theme/icons/download.png"/>
+      <file href="theme/icons/draw.png"/>
+      <file href="theme/icons/english.png"/>
+      <file href="theme/icons/experiment.png"/>
+      <file href="theme/icons/explore.png"/>
+      <file href="theme/icons/file.png"/>
+      <file href="theme/icons/gallery.png"/>
+      <file href="theme/icons/geography.png"/>
+      <file href="theme/icons/guide.png"/>
+      <file href="theme/icons/history.png"/>
+      <file href="theme/icons/info.png"/>
+      <file href="theme/icons/interactive.png"/>
+      <file href="theme/icons/letters.png"/>
+      <file href="theme/icons/listen.png"/>
+      <file href="theme/icons/math.png"/>
+      <file href="theme/icons/music.png"/>
+      <file href="theme/icons/nature.png"/>
+      <file href="theme/icons/objectives.png"/>
+      <file href="theme/icons/observe.png"/>
+      <file href="theme/icons/passport.png"/>
+      <file href="theme/icons/perform.png"/>
+      <file href="theme/icons/piece.png"/>
+      <file href="theme/icons/pieces.png"/>
+      <file href="theme/icons/play.png"/>
+      <file href="theme/icons/present.png"/>
+      <file href="theme/icons/reflection.png"/>
+      <file href="theme/icons/roadmap.png"/>
+      <file href="theme/icons/share.png"/>
+      <file href="theme/icons/sport.png"/>
+      <file href="theme/icons/start.png"/>
+      <file href="theme/icons/stop.png"/>
+      <file href="theme/icons/suitcase.png"/>
+      <file href="theme/icons/technology.png"/>
+      <file href="theme/icons/think.png"/>
+      <file href="theme/icons/think_alt.png"/>
+      <file href="theme/icons/video.png"/>
+      <file href="theme/img/icons.png"/>
+      <file href="theme/img/licenses.gif"/>
+      <file href="theme/screenshot.png"/>
+      <file href="theme/style.css"/>
+      <file href="theme/style.js"/>
+    </resource>
+  </resources>
+</manifest>
